@@ -4,7 +4,7 @@
 
 Breath of the Past is an unofficial fan demake project exploring what a native 3D open-world adventure can look like within the limits of the Nintendo DS and DS Lite.
 
-[Watch the original development video](https://www.youtube.com/watch?v=ZQpJP1iXrks)
+[Original development video](https://www.youtube.com/watch?v=ZQpJP1iXrks) · [Latest 30-second gameplay update](https://youtube.com/shorts/C3lKoAFYGBw)
 
 ## Beta 1.0 development checkpoint - January 1, 2027
 
@@ -19,11 +19,11 @@ The latest private normal candidate, LL450, passed 26 focused emulator checks. T
 | DS Lite timing diagnostic | Glider award reached; 32/32 final counters verified |
 | Fourth-orb underflow intervals in separate hardware tests | 531 to 98 (82% fewer) |
 
-**This is a public development and testing information page, not a playable download.** The latest normal ROM is not yet qualified on physical hardware or cleared for redistribution. The separate DS Lite diagnostic still recorded 634 display-underflow intervals. The 30 FPS target is not a guarantee. Captured Memories and DLC are not enabled in this candidate.
+[Full test results and current development notes](docs/TEST_STATUS.md)
 
 ## Gameplay highlights
 
-All four screenshots below are from the actual LL450 Nintendo DS emulator replays, enlarged at integer scale from the original 256 x 192 screen. They are development screenshots, not proof of full handheld qualification.
+Actual LL450 gameplay captured in the Nintendo DS emulator at native screen resolution and enlarged 4× for clarity.
 
 ![Paragliding over the Temple of Time](highlights/01-LL450-paraglider-over-the-temple.png)
 
@@ -32,6 +32,26 @@ All four screenshots below are from the actual LL450 Nintendo DS emulator replay
 | ![The blue altar inside Ja Baij Shrine](highlights/02-LL450-ja-baij-altar.png) | ![Cryonis raising the Keh Namut gate](highlights/03-LL450-cryonis-gate.png) |
 
 ![Approaching Ja Baij Shrine](highlights/04-LL450-ja-baij-approach.png)
+
+### Explore the Great Plateau
+
+| Climbing the tower | Exploring the overworld |
+| --- | --- |
+| ![Link climbing a tower with the stamina wheel](highlights/06-LL450-tower-climb.png) | ![Link running through the forest meadow](highlights/07-LL450-great-plateau.png) |
+
+### Shrine puzzles and the Temple of Time
+
+| Remote Bomb in Ja Baij | Goddess Statue blessing |
+| --- | --- |
+| ![Remote Bomb rune in Ja Baij Shrine](highlights/08-LL450-remote-bomb.png) | ![Goddess Statue inside the Temple of Time](highlights/09-LL450-goddess-statue.png) |
+
+### The Great Plateau finale
+
+| King Rhoam reveal | Receiving the paraglider |
+| --- | --- |
+| ![King Rhoam on the Temple of Time roof](highlights/10-LL450-rooftop-story.png) | ![Link receives the paraglider](highlights/11-LL450-paraglider-award.png) |
+
+![Link gliding past the Temple of Time](highlights/12-LL450-flight.png)
 
 ## Test highlights
 
