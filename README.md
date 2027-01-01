@@ -25,7 +25,11 @@ The latest private normal candidate, LL450, passed 26 focused emulator checks. T
 
 ### Cinematic moments
 
-Earlier in-engine captures from the opening overlook and Great Plateau Tower sequence (pre-LL450 development builds).
+Earlier in-engine captures from the opening and Great Plateau Tower sequence (pre-LL450 development builds).
+
+| Link awakens | Receiving the Sheikah Slate |
+| --- | --- |
+| ![Close-up of Link awakening in the Shrine of Resurrection](highlights/17-earlier-link-awakening.png) | ![Link receiving the Sheikah Slate](highlights/18-earlier-sheikah-slate.png) |
 
 ![The Great Plateau overlook](highlights/13-earlier-great-plateau-overlook.png)
 
