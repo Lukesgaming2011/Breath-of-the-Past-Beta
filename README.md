@@ -21,6 +21,24 @@ The latest private normal candidate, LL450, passed 26 focused emulator checks. T
 
 **This is a public development and testing information page, not a playable download.** The latest normal ROM is not yet qualified on physical hardware or cleared for redistribution. The separate DS Lite diagnostic still recorded 634 display-underflow intervals. The 30 FPS target is not a guarantee. Captured Memories and DLC are not enabled in this candidate.
 
+## Gameplay highlights
+
+All four screenshots below are from the actual LL450 Nintendo DS emulator replays, enlarged at integer scale from the original 256 x 192 screen. They are development screenshots, not proof of full handheld qualification.
+
+![Paragliding over the Temple of Time](highlights/01-LL450-paraglider-over-the-temple.png)
+
+| Ja Baij altar | Keh Namut Cryonis gate |
+|---|---|
+| ![The blue altar inside Ja Baij Shrine](highlights/02-LL450-ja-baij-altar.png) | ![Cryonis raising the Keh Namut gate](highlights/03-LL450-cryonis-gate.png) |
+
+![Approaching Ja Baij Shrine](highlights/04-LL450-ja-baij-approach.png)
+
+## Test highlights
+
+![LL450 emulator checks and separate DS Lite diagnostic results](highlights/05-beta-1.0-LL450-emulator-and-L06-hardware.png)
+
+The DS Lite diagnostic is a separate test, not a complete normal-game hardware run.
+
 ## Explore the beta
 
 - [What's new](RELEASE_NOTES.md)

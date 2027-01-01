@@ -1,6 +1,6 @@
 # Distribution review
 
-**Proposed public scope for this draft is the reviewed documentation only.** No executable, asset archive, installer, binary patch, playable build, source archive or media is approved for distribution. This document records the review decision. It grants no rights.
+**Public project scope is reviewed documentation and selected development screenshots/statistical illustrations only.** No executable, asset archive, installer, binary patch, playable build, source archive or media is approved for distribution. This document records the review decision. It grants no rights.
 
 | Material | Review decision |
 | --- | --- |
@@ -8,7 +8,7 @@
 | Engine code, build tools and dependencies | Withhold until provenance, redistribution terms, embedded data and required notices are checked file by file. A repository license cannot establish permission for unrelated inputs. |
 | Normal and diagnostic game images | Local use only. Both contain content for which redistribution permission has not been established. |
 | Artwork, title treatments, models, textures, animations, maps, game data and derived banks | Exclude original and converted forms. Compression or a different file extension does not resolve the outstanding permissions. |
-| Dialogue, effects, score, audio banks, video and screenshots | Exclude. No public media pack or preview is part of this draft. |
+| Dialogue, effects, score, audio banks, video and screenshots | Exclude. No original game audio, video or source asset pack is included. The project page uses only individually reviewed screenshots of the demake and an original test-results graphic. |
 | Development and testing files | Exclude saves, firmware, keys, raw logs, personal information, local paths, diagnostics, temporary files and internal manifests. |
 
 ## Possible later distribution paths
