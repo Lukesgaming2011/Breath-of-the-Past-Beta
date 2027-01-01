@@ -23,7 +23,21 @@ The latest private normal candidate, LL450, passed 26 focused emulator checks. T
 
 ## Gameplay highlights
 
-Actual LL450 gameplay captured in the Nintendo DS emulator at native screen resolution and enlarged 4× for clarity.
+### Cinematic moments
+
+Earlier in-engine captures from the opening overlook and Great Plateau Tower sequence (pre-LL450 development builds).
+
+![The Great Plateau overlook](highlights/13-earlier-great-plateau-overlook.png)
+
+| The tower emerges | The tower revealed |
+| --- | --- |
+| ![Sheikah Tower rising from the ground](highlights/14-earlier-tower-emergence.png) | ![Sheikah Tower against the sky](highlights/15-earlier-tower-reveal.png) |
+
+![Calamity Ganon at Hyrule Castle during the tower cutscene](highlights/16-earlier-calamity-ganon-cutscene.png)
+
+### Latest LL450 gameplay
+
+Captured in the Nintendo DS emulator at native screen resolution and enlarged 4× for clarity.
 
 ![Paragliding over the Temple of Time](highlights/01-LL450-paraglider-over-the-temple.png)
 
